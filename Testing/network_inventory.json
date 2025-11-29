@@ -1,0 +1,84 @@
+[
+    {
+        "ip": "192.168.1.1",
+        "hostname": "R1",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.3.2",
+            "192.168.5.2",
+            "192.168.4.2"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.3.2",
+        "hostname": "Switch1",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.6.1",
+            "192.168.3.1"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.6.1",
+        "hostname": "R2",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.4.1",
+            "192.168.6.2",
+            "192.168.7.2"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.4.1",
+        "hostname": "R1",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.3.2",
+            "192.168.5.2",
+            "192.168.4.2"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.4.2",
+        "hostname": "R2",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.4.1",
+            "192.168.6.2",
+            "192.168.7.2"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.6.2",
+        "hostname": "Switch1",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.6.1",
+            "192.168.3.1"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    },
+    {
+        "ip": "192.168.3.1",
+        "hostname": "R1",
+        "vendor": "Cisco",
+        "neighbor_ips": [
+            "192.168.3.2",
+            "192.168.5.2",
+            "192.168.4.2"
+        ],
+        "username": "netkode",
+        "password": "netkode"
+    }
+]
